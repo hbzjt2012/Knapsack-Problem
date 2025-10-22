@@ -1,0 +1,60 @@
+# ===========================
+# Ignore build directories in any subfolder
+# ===========================
+**/build/
+
+# ===========================
+# Ignore CMake generated files
+# ===========================
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/Makefile
+**/*.dir/
+**/*.vcxproj*
+**/*.sln
+
+# ===========================
+# Ignore Visual Studio / IDE files
+# ===========================
+**/*.user
+**/*.userosscache
+**/*.suo
+**/*.VC.db
+**/*.VC.opendb
+**/*.ncb
+**/*.sdf
+**/*.opensdf
+**/*.log
+**/*.idb
+**/*.pdb
+**/*.ipch
+**/*.ilk
+**/*.iobj
+**/*.tlog/
+
+# ===========================
+# Ignore temporary / object files
+# ===========================
+**/*.o
+**/*.obj
+**/*.exe
+**/*.out
+**/*.tmp
+**/*.log
+**/*.class
+**/*.jar
+
+# ===========================
+# Ignore OS-specific files
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Optional: ignore backup or editor temp files
+# ===========================
+*~
+*.swp
+*.bak
+*.tmp
